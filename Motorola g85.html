@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Motorola G85 - Tienda Online</title>
+  <link rel="icon" type="image/png" sizes="16x16"  href="/favicon-16x16.png">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .producto-img {
+      width: 500px;
+      border-radius: 10px;
+    }
+    .producto-info {
+      margin-top: 20px;
+    }
+    .producto-info h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .producto-info p {
+      font-size: 16px;
+      color: #444;
+      line-height: 1.6;
+    }
+    .precio {
+      font-size: 24px;
+      color: #e91e63;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+    .colores, .almacenamiento {
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: bold;
+      margin-right: 10px;
+    }
+    select {
+      padding: 8px;
+      font-size: 16px;
+    }
+    .boton-comprar {
+      background-color: #4CAF50;
+      color: white;
+      padding: 14px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+    .boton-comprar:hover {
+      background-color: #388e3c;
+    }
+    .caracteristicas, .reseñas {
+      margin-top: 30px;
+    }
+    .caracteristicas ul {
+      list-style: none;
+      padding: 0;
+    }
+    .caracteristicas li::before {
+      content: "✔️";
+      margin-right: 8px;
+      color: #4CAF50;
+    }
+    .reseñas h3 {
+      margin-bottom: 10px;
+    }
+    .reseña {
+      background-color: #f9f9f9;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .reseña strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+  <div class="container">
+    <img src="motog85.jpg" alt="Motorola G85" class="producto-img">
+    <div class="producto-info">
+      <h1>Motorola G85</h1>
+      <p>El nuevo Motorola G85 te ofrece una experiencia fluida y potente con su pantalla OLED de 6.7", cámara triple de 50MP y batería de larga duración. Disfruta de un diseño moderno, gran rendimiento y conectividad 5G para tu día a día.</p>
+      <div class="precio">$799.999,00</div>
+
+      <div class="colores">
+        <label for="color">Color:</label>
+        <select id="color">
+          <option>Purple</option>
+          <option>Negro</option>
+          <option>Azul</option>
+        </select>
+      </div>
+
+      <div class="almacenamiento">
+        <label for="almacenamiento">Almacenamiento:</label>
+        <select id="almacenamiento">
+          <option>128 GB</option>
+          <option>256 GB</option>
+        </select>
+      </div>
+
+      <button class="boton-comprar">Comprar ahora</button>
+
+      <div class="caracteristicas">
+        <h3>Características:</h3>
+        <ul>
+          <li>Pantalla OLED 6.7" Full HD+</li>
+          <li>Procesador Snapdragon 695</li>
+          <li>Cámara triple 50MP + 8MP + 2MP</li>
+          <li>Batería 5000 mAh con carga rápida</li>
+          <li>Conectividad 5G</li>
+        </ul>
+      </div>
+
+      <div class="reseñas">
+        <h3>Reseñas de clientes:</h3>
+        <div class="reseña">
+          <strong>⭐️⭐️⭐️⭐️⭐️ - Carla F.</strong>
+          Muy buen celular, la pantalla se ve increíble y la batería dura mucho.
+        </div>
+        <div class="reseña">
+          <strong>⭐️⭐️⭐️⭐️ - Diego S.</strong>
+          Excelente relación calidad-precio, lo recomiendo para uso diario.
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer style="background-color: #333; color: #fff; text-align: center; padding: 20px;">
+    <p>&copy; 2025 TuNombre. Todos los derechos reservados.</p>
+    <nav>
+      <a href="https://www.facebook.com" target="_blank" style="color: #fff; margin: 0 10px; text-decoration: none;">Facebook</a>
+      <a href="https://www.twitter.com" target="_blank" style="color: #fff; margin: 0 10px; text-decoration: none;">Twitter</a>
+      <a href="https://www.instagram.com" target="_blank" style="color: #fff; margin: 0 10px; text-decoration: none;">Instagram</a>
+    </nav>
+    <p>Contacto: <a href="mailto:contacto@tupagina.com" style="color: #fff; text-decoration: none;">contacto@tupagina.com</a></p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

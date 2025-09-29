@@ -1,0 +1,112 @@
+.seccion1{
+    height: 600px;
+    background-color: rgb(252, 252, 252);
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+img{
+    width: 150px;
+    height: 150px;
+    margin: 30px 10px 5px 10px;
+}
+.seccion1 > div {
+    text-align: center;
+    margin-right: 150px;
+    margin-left: 80px;
+}
+button{
+    height: 50px;
+}
+h1 {
+    font-family: "Yellowtail", cursive!important;
+    font-weight: 400!important;
+    font-style: normal;
+  }
+  
+.seccion2{
+    background-color: rgb(201, 201, 201);
+}
+.perfil{
+    width: 120px;
+    height: 120px;
+    border-radius: 50px;
+    float: right;
+}
+.formulario{
+    width: 300px;
+    margin: 10px;
+}
+.busqueda{
+    width: 300px;
+    height: 30px;
+}
+.focus{
+    width: 200px;
+    height: 200px;
+}
+/* Puedes ajustar el valor de margin-top según lo que necesites */
+.seccion2 > .video-centro {
+   width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.form-video-flex {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+}
+
+.form-video-flex form {
+  flex: 1 1 300px;
+}
+
+.form-video-flex .video-centro {
+  flex: 1 1 560px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+.tabla-centro {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+@media all and (min-width:600px) and (max-width: 1023px)/*vista tablet*/{
+ body{
+    background-color: blue;
+ }
+ .caja3{
+    display: none;
+ }
+
+}
+@media all and (max-width: 599px)/*vista celular*/{
+    body{background-color: green ;
+    }
+    .caja2,.caja4{
+            display: none;
+    }
+}
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+@media (max-width: 900px) {
+  .form-video-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .form-video-flex form,
+  .form-video-flex .video-centro {
+    width: 100%;
+    max-width: 560px;
+  }
+}

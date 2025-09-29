@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Compra Samsung Galaxy S25 Ultra</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Mi Tienda</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card shadow-sm">
+                    <img src="samsung s25 ultra 1190x1200.webp" class="card-img-top img-fluid" style="object-fit: cover; height: 350px;" alt="Samsung Galaxy S25 Ultra">
+                    <div class="card-body">
+                        <h3 class="card-title">Samsung Galaxy S25 Ultra</h3>
+                        <p class="card-text text-muted">256Gb Titanium Gray</p>
+                        <ul class="list-group list-group-flush mb-3">
+                            <li class="list-group-item">Pantalla: 6.8" QHD+</li>
+                            <li class="list-group-item">Procesador: Snapdragon 8 Gen 3</li>
+                            <li class="list-group-item">Cámara: 200MP + 12MP + 10MP</li>
+                            <li class="list-group-item">Batería: 5000mAh</li>
+                        </ul>
+                        <h4 class="text-success mb-3">$1200</h4>
+                        <span class="badge bg-success mb-2">En stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card shadow-sm p-4">
+                    <h4 class="mb-3">Completa tu compra</h4>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="direccion" class="form-label">Dirección de envío</label>
+                            <input type="text" class="form-control" id="direccion" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="cantidad" class="form-label">Cantidad</label>
+                            <input type="number" class="form-control" id="cantidad" min="1" max="10" value="1" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="pago" class="form-label">Método de pago</label>
+                            <select class="form-select" id="pago" required>
+                                <option value="">Selecciona...</option>
+                                <option>Tarjeta de crédito</option>
+                                <option>Tarjeta de débito</option>
+                                <option>Transferencia bancaria</option>
+                                <option>MercadoPago</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Comprar ahora</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-primary text-white text-center py-3 mt-4">
+        &copy; 2025 Mi Tienda - Todos los derechos reservados
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
